@@ -1,3 +1,2 @@
 theme = "Monokai Pro"
 macos-option-as-alt = true
-keybind = global:ctrl+space=toggle_quick_terminal
