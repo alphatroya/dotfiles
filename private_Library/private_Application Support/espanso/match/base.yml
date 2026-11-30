@@ -21,6 +21,7 @@ matches:
         type: shell
         params:
           cmd: "date +\"%H:%M\""
+          shell: bash
           macos_override_path: false
 
   - triggers: [tqc_, ейс_]
@@ -30,6 +31,7 @@ matches:
         type: shell
         params:
           cmd: "date +\"%H:%M\""
+          shell: bash
           macos_override_path: false
       - name: "clipb"
         type: "clipboard"
@@ -41,6 +43,7 @@ matches:
         type: shell
         params:
           cmd: "date +\"%H:%M\""
+          shell: bash
           macos_override_path: false
       - &date
         name: date
