@@ -4,7 +4,6 @@ fish = "auto"
 
 [bootstrap.packages]
 "brew:aria2" = "latest"
-"brew:bat" = "latest"
 "brew:chezmoi" = "latest"
 "brew:curl" = "latest"
 "brew:fish" = "latest"

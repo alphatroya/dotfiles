@@ -4,6 +4,7 @@
 "cargo:jj-cli" = "latest"
 "go:github.com/icholy/git-get" = "latest"
 atuin = "latest"
+bat = "latest"
 fd = "latest"
 go = "latest"
 jjui = "latest"
