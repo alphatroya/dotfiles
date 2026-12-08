@@ -280,7 +280,6 @@ vim.api.nvim_set_keymap("n", "<leader><leader>", ":bnext<CR>", {
 --- Enable LSP servers for Neovim 0.11+
 vim.lsp.enable({
 	"gopls",
-	"lua_ls",
 	"sourcekit",
 })
 
