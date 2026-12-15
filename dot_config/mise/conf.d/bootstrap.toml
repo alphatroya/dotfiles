@@ -15,7 +15,6 @@ fish = "auto"
 "brew:tree-sitter" = "latest"
 "brew:tree" = "latest"
 "brew:xcodes" = "latest"
-"brew-cask:keepassxc" = "latest"
 
 [bootstrap.hooks.post-packages]
 run = "fish -c 'fisher update && set -U tide_left_prompt_items pwd vcs newline character'"
